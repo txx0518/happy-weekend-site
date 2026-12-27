@@ -23,10 +23,14 @@ happy-weekend-site/
 ├── happy-weekend-meme/index.html    Happy Weekend Memes
 ├── happy-weekend-meaning/index.html Happy Weekend Meaning
 ├── assets/css/style.css             全站样式
+├── assets/js/ghost.js               点图库图片 → 弹鬼脸
+├── assets/js/wish-pop.js            首页点祝福语 → 弹主题图
 ├── assets/img/images/               24 张 SVG 插图（图片页）
 ├── assets/img/gif/                  23 张 SVG 动画（GIF 页）
 ├── assets/img/meme/                 31 张 SVG 梗图（梗图页）
+├── assets/img/wish/                 12 张主题 SVG（首页祝福语弹图）
 ├── tools/gen-galleries.mjs          重新生成 SVG 并替换图库的脚本
+├── tools/gen-wish-images.mjs        重新生成首页主题图
 ├── 404.html
 ├── robots.txt
 ├── sitemap.xml

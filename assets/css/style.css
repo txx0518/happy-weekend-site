@@ -405,3 +405,65 @@ ol.steps {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-16px); }
 }
+
+/* ---------- Homepage wish click popup ---------- */
+
+.has-wish-pop ul.wishes li {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.has-wish-pop ul.wishes li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(31, 42, 46, 0.1);
+}
+
+.wish-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(12, 18, 20, 0.64);
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.wish-modal[hidden] { display: none; }
+.wish-modal.is-open { opacity: 1; }
+
+.wish-card {
+  margin: 0;
+  width: min(520px, 92vw);
+  background: var(--paper);
+  border-radius: 16px;
+  overflow: hidden;
+  transform: scale(0.6);
+  transition: transform 0.25s cubic-bezier(0.2, 1.5, 0.4, 1);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.wish-modal.is-open .wish-card { transform: scale(1); }
+
+.wish-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+
+.wish-card figcaption { padding: 14px 18px 16px; }
+
+.wish-quote {
+  margin: 0 0 6px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.wish-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}

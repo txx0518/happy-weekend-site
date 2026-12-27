@@ -31,7 +31,7 @@
     // restart the pop animation even on rapid clicks
     modal.classList.remove('is-open');
     void modal.offsetWidth;
-    requestAnimationFrame(() => modal.classList.add('is-open'));
+    modal.classList.add('is-open');
   }
 
   function close() {

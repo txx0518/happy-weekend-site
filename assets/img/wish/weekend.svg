@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Happy Weekend!">
+  <title>Happy Weekend!</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d6fd6"/>
+      <stop offset="1" stop-color="#2f3b96"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="640" cy="90" r="170" fill="#ffffff" opacity="0.14"/>
+  <circle cx="100" cy="540" r="190" fill="#ffffff" opacity="0.10"/>
+  <circle cx="700" cy="520" r="70" fill="#ffffff" opacity="0.08"/>
+  <text x="400" y="258" text-anchor="middle" font-size="128" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif">🎊</text>
+  <text x="400" y="396" text-anchor="middle" font-size="56" font-weight="800" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif">Happy Weekend!</text>
+</svg>
