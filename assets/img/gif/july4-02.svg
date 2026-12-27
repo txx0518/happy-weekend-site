@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="A waving flag with &quot;Happy weekend!&quot;">
+  <title>A waving flag with "Happy weekend!"</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d4da8"/>
+      <stop offset="1" stop-color="#a02334"/>
+    </linearGradient>
+  </defs>
+  <style>@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+@keyframes wiggle{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes rise{0%{transform:translateY(34px);opacity:.55}60%,100%{transform:translateY(0);opacity:1}}
+@keyframes slide{0%{transform:translateY(-44px)}60%,100%{transform:translateY(0)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes grow{0%{transform:scale(.72)}60%,100%{transform:scale(1)}}
+.anim{transform-box:fill-box;transform-origin:center}
+.bounce{animation:bounce 1.4s ease-in-out infinite}
+.wiggle{animation:wiggle 1.2s ease-in-out infinite}
+.float{animation:float 1.8s ease-in-out infinite}
+.pulse{animation:pulse 1.3s ease-in-out infinite}
+.rise{animation:rise 2s ease-in-out infinite}
+.slide{animation:slide 1.6s ease-in-out infinite}
+.spin{animation:spin 2.2s linear infinite}
+.grow{animation:grow 1.8s ease-in-out infinite}</style>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="640" cy="90" r="170" fill="#ffffff" opacity="0.14"/>
+  <circle cx="100" cy="540" r="190" fill="#ffffff" opacity="0.10"/>
+  <circle cx="700" cy="520" r="70" fill="#ffffff" opacity="0.08"/>
+  <g class="anim wiggle"><text x="400" y="258" text-anchor="middle" font-size="128" font-family="'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif">🇺🇸</text></g>
+  <text x="400" y="396" text-anchor="middle" font-size="56" font-weight="800" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif">Happy weekend!</text>
+</svg>
