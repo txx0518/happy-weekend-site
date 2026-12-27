@@ -54,7 +54,7 @@ happy-weekend-site/
 
 ## 上线前要处理
 
-1. **替换域名占位符**：`sitemap.xml` 与 `robots.txt` 里的 `https://happyweekend.example/` 换成真实域名（共 7 处）。
+1. ~~**替换域名占位符**~~：已替换为 GitHub Pages 地址 `https://txx0518.github.io/happy-weekend-site/`（若以后绑定自有域名需同步改 `sitemap.xml`、`robots.txt`）。
 2. **canonical / JSON-LD 里的相对 URL**：目前用 `./`、`../` 相对路径，上线后建议改为带域名的绝对 URL。
 3. **图片 / GIF 素材**：图片、GIF、梗图页已用**本地生成的原创 SVG 插图/动画**（共 78 个文件，无版权问题），页面用 `<img>` + 描述性 alt 真图展示。如需换成真实照片/真实 GIF，按同名替换 `assets/img/images|gif|meme/` 里的文件即可（或改 HTML 里对应的 `src`）。重新生成：`node tools/gen-galleries.mjs`。
 4. **提交收录**：部署后在 Google Search Console / Bing Webmaster 提交 `sitemap.xml`。
