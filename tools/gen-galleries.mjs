@@ -56,52 +56,6 @@ const GROUPS = {
     },
   ],
 
-  'happy-weekend-gif/index.html': [
-    {
-      slug: 'gif/funny',
-      items: [
-        { e: '☕', lines: ['Happy weekend!'], bg: ['#a0673f', '#6a3d22'], a: 'bounce' },
-        { e: '⏰', lines: ['Weekend mode'], bg: ['#e0a92e', '#b07a18'], a: 'wiggle' },
-        { e: '🐱', lines: ['Weekend mode: on.'], bg: ['#6c7bd9', '#3d4a9e'], a: 'pulse' },
-        { e: '🐶', lines: ['Happy weekend!'], bg: ['#e2a23b', '#b6781c'], a: 'wiggle' },
-        { e: '🌞', lines: ['Happy weekend!'], bg: ['#ff9a5a', '#e9543d'], a: 'rise' },
-        { e: '🎈', lines: ['Happy weekend'], bg: ['#e066a0', '#9a4a8a'], a: 'float' },
-        { e: '🎉', lines: ['Happy weekend!'], bg: ['#7b5ea7', '#4d3a70'], a: 'pulse' },
-        { e: '🙌', lines: ['Happy weekend!'], bg: ['#3e9b8c', '#256c62'], a: 'bounce' },
-        { e: '🥞', lines: ['Happy weekend!'], bg: ['#d99a3c', '#a86f1f'], a: 'spin' },
-        { e: '🕶️', lines: ['Happy weekend!'], bg: ['#6d6d7a', '#3f3f49'], a: 'slide' },
-      ],
-    },
-    {
-      slug: 'gif/goodmorning',
-      items: [
-        { e: '🌅', lines: ['Good morning and', 'happy weekend.'], bg: ['#ff9a5a', '#e9543d'], a: 'rise' },
-        { e: '⏰', lines: ['Good morning,', 'weekend!'], bg: ['#f2b04a', '#c47b16'], a: 'wiggle' },
-        { e: '😴', lines: ['Good morning —', "it's the weekend."], bg: ['#7c8cd9', '#3d4a9e'], a: 'pulse' },
-        { e: '☕', lines: ['Good morning,', 'happy weekend!'], bg: ['#a0673f', '#6a3d22'], a: 'bounce' },
-        { e: '🌸', lines: ['Good morning!', 'Happy weekend.'], bg: ['#e066a0', '#9a4a8a'], a: 'grow' },
-      ],
-    },
-    {
-      slug: 'gif/july4',
-      items: [
-        { e: '🎆', lines: ['Happy 4th of July', 'weekend!'], bg: ['#3a3d98', '#b22b3a'], a: 'pulse' },
-        { e: '🇺🇸', lines: ['Happy weekend!'], bg: ['#2d4da8', '#a02334'], a: 'wiggle' },
-        { e: '🎇', lines: ['Happy 4th of July'], bg: ['#3d44a0', '#bf3b2f'], a: 'pulse' },
-        { e: '🍔', lines: ['Enjoy the long', 'weekend!'], bg: ['#d97a2b', '#a83a2b'], a: 'bounce' },
-      ],
-    },
-    {
-      slug: 'gif/halloween',
-      items: [
-        { e: '👻', lines: ['Happy Halloween', 'weekend!'], bg: ['#3c2a5e', '#16102b'], a: 'float' },
-        { e: '🎃', lines: ['Happy weekend!'], bg: ['#d97706', '#7c2d12'], a: 'pulse' },
-        { e: '🐈', lines: ['Have a spooky', 'weekend.'], bg: ['#2b2b3d', '#111122'], a: 'wiggle' },
-        { e: '🧟', lines: ['Happy Halloween', 'weekend!'], bg: ['#5d4a7a', '#2c1e45'], a: 'bounce' },
-      ],
-    },
-  ],
-
   'happy-weekend-meme/index.html': [
     {
       slug: 'meme/funny',

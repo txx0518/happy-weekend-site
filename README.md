@@ -29,7 +29,8 @@ happy-weekend-site/
 ├── assets/img/gif/                  23 张 SVG 动画（GIF 页）
 ├── assets/img/meme/                 31 张 SVG 梗图（梗图页）
 ├── assets/img/wish/                 12 张主题 SVG（首页祝福语弹图）
-├── tools/gen-galleries.mjs          重新生成 SVG 并替换图库的脚本
+├── tools/gen-galleries.mjs          重新生成图片/梗图页 SVG 并替换图库的脚本
+├── tools/gen-gif-svgs.mjs           重新生成 GIF 页动画场景 SVG
 ├── tools/gen-wish-images.mjs        重新生成首页主题图
 ├── 404.html
 ├── robots.txt
